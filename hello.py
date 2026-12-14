@@ -3,5 +3,5 @@ def saluer(nom):
 
 
 if __name__ == "__main__":
-    nom = input("Quel est ton prénom ? ")
+    nom = input("Quel est ton nom de famille ? ")
     print(saluer(nom))
